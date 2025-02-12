@@ -1,5 +1,7 @@
 Welcome to the CHM wiki!
 
+If endiness issue is encountered, correct it from '>' to '<' (see, e.g., correct_endianness function in `Example_pre/halos_and_members.py').
+
 # Details about outputs and consolidation
 1. Clusters are stored as `hdf5` files, one file per cluster, named by cluster ID (e.g., `1.hdf5` for a cluster with ID 1). Each file contains `associated` and `unassociated` categories, where `associated` has members associated with halos and `unassociated` has members not belonging to any resolved halo.
  
